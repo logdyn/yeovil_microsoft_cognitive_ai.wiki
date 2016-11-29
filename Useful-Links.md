@@ -1,0 +1,1 @@
+* Api Documentation: https://www.microsoft.com/cognitive-services/en-us/documentation

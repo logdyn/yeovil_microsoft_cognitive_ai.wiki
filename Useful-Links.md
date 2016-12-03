@@ -1,3 +1,3 @@
 * <http://www.w3schools.com/>
-* [VS C# MVC Tutorial](https://msdn.microsoft.com/en-GB/library/dd410597(v=vs.100).aspx)
+* [VS C# MVC Stuff](https://msdn.microsoft.com/en-us/library/gg416514(v=vs.108).aspx)
 * Api Documentation: https://www.microsoft.com/cognitive-services/en-us/documentation

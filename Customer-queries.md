@@ -1,4 +1,4 @@
-- [ ] user account email capture. (for mailing / password reset)
+- [x] user account email capture. (for mailing / password reset)
 - [ ] user details capture.
 - [ ] captured details viewer
 - [ ] user account expiration (2 - 5 years).

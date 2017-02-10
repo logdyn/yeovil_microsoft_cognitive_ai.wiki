@@ -1,0 +1,7 @@
+- [ ] user account email capture. (for mailing / password reset)
+- [ ] user details capture.
+- [ ] captured details viewer
+- [ ] user account expiration (2 - 5 years).
+- [ ] UI design?
+- [ ] use other computers as screens.
+- [ ] what domain name to register

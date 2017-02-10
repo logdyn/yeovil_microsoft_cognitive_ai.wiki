@@ -5,3 +5,4 @@
 5. Check for warnings
 6. Run code, test functionality according to instructions in the issue
 7. Check formatting and code style
+8. Confirm commit and create pull request if review passes

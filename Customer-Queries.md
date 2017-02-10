@@ -5,3 +5,4 @@
 - [ ] UI design?
 - [ ] use other computers as screens.
 - [ ] what domain name to register
+- [ ] support mutiple API keys?
